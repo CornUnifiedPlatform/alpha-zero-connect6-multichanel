@@ -25,7 +25,7 @@ args = dotdict({
 
     'checkpoint': './temp/',
     'load_model': True,
-    'load_folder_file': ('./12.4','best5.pth.tar'),
+    'load_folder_file': ('./savedmodels','12.4.pth.tar'),
     'numItersForTrainExamplesHistory': 20,
 
 })
